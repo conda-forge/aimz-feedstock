@@ -1,5 +1,5 @@
 {% set name = "aimz" %}
-{% set version = "0.18.1" %}
+{% set version = "0.19.0" %}
 {% set python_min = 3.12 %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/aimz-{{ version }}.tar.gz
-  sha256: c5347dc4488fb7b09e7f05048551fa0400d8c67ab3af8b88c39b501789b4c03d
+  sha256: 77936175dd0ee7f6e2c9ae410b798b403d7c6881919c7759155c3bc6c207f81b
 
 build:
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
@@ -22,12 +22,12 @@ requirements:
     - pip
   run:
     - python >={{ python_min }}
-    - dask-core >=2026.1
-    - jax >=0.10
+    - dask-core >=2026.7
+    - jax >=0.11
     - numpyro >=0.22
     - psutil >=7
-    - xarray >=2026.1
-    - zarr >=3.2
+    - xarray >=2026.7
+    - zarr >=3.3
 
 test:
   imports:
